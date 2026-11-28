@@ -121,6 +121,8 @@
       align-items: baseline;
       margin-bottom: 0.5px;
     }
+    .project-title-link { text-decoration: none; color: inherit; display: inline-block; }
+    .project-title-link:hover .project-title { color: #0284c7; text-decoration: underline; }
     .project-title {
       font-weight: 700;
       font-size: 8.8pt;
@@ -486,6 +488,8 @@
         text-decoration: underline !important;
         min-height: auto !important;
       }
+      .project-title-link { text-decoration: none !important; color: #0f172a !important; display: inline !important; }
+      .project-title-link .project-title { color: #0f172a !important; text-decoration: none !important; }
       .project-header, .two-col-row {
         display: flex !important;
         flex-direction: row !important;
@@ -562,17 +566,17 @@
   <!-- Floating Print Helper Bar -->
   <div class="print-bar">
     <div>
-      <strong>Shakil Jamil Mrida — Software Engineer CV</strong> (ATS &amp; Mobile-Optimized 1-Page A4)
+      <strong>Shakil Jamil Mrida — Software Engineer CV</strong> (ATS &amp; 1-Page A4)
     </div>
     <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap; justify-content:center;">
       <a href="index.html" style="color:#93c5fd; text-decoration:none; padding:5px 8px; font-weight:500;">← Back to Portfolio</a>
-      <a href="Shakil_Jamil_Mrida_CV.pdf" download="Shakil_Jamil_Mrida_CV.pdf" class="print-btn" style="background:#059669; text-decoration:none;">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-        <span>Download PDF (Interactive Links)</span>
+      <a href="Shakil_Jamil_Mrida_CV.pdf" download="Shakil_Jamil_Mrida_CV.pdf" class="print-btn" style="background:#059669; text-decoration:none; font-size:12px; font-weight:700; padding:8px 18px; box-shadow:0 2px 8px rgba(5,150,105,0.4);">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        <span>Download PDF (Clickable Links)</span>
       </a>
-      <button onclick="window.print()" class="print-btn">
+      <button onclick="window.print()" class="print-btn" style="background:#334155;">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
-        <span>Print (Ctrl + P)</span>
+        <span>Print to Paper (Ctrl + P)</span>
       </button>
     </div>
   </div>
@@ -619,7 +623,7 @@
     <div class="project-card">
       <div class="project-header">
         <div>
-          <span class="project-title">PulseQueue</span> 
+          <a href="https://shakiljamil.github.io/pulsequeue/" target="_blank" rel="noopener noreferrer" class="project-title">PulseQueue</a> 
           <span class="project-type">(Real-Time Smart Appointment &amp; Queue Platform) Flagship Project</span>
         </div>
         <div class="project-date">2024 – Present</div>
@@ -640,7 +644,7 @@
     <div class="project-card">
       <div class="project-header">
         <div>
-          <span class="project-title">Quick Eagle Courier Service</span> 
+          <a href="https://shakiljamil.github.io/courier/" target="_blank" rel="noopener noreferrer" class="project-title">Quick Eagle Courier Service</a> 
           <span class="project-type">(Courier Logistics &amp; Rate Engine Web Application) Lead Full-Stack</span>
         </div>
         <div class="project-date">2024</div>
@@ -661,7 +665,7 @@
     <div class="project-card">
       <div class="project-header">
         <div>
-          <span class="project-title">Smart Inventory Management System</span> 
+          <a href="https://shakiljamil.github.io/inventory/" target="_blank" rel="noopener noreferrer" class="project-title">Smart Inventory Management System</a> 
           <span class="project-type">(Automated Clearance Pricing ERP) Backend Developer</span>
         </div>
         <div class="project-date">2024</div>
@@ -682,8 +686,8 @@
     <div class="extra-projects">
       <strong>Other Academic Projects:</strong> 
       System Architecture Spec (<a href="https://github.com/ShakilJamil/Software-Engineering" target="_blank" rel="noopener noreferrer">GitHub</a>) &bull; 
-      1971 Liberation War OpenGL C++ (<a href="https://github.com/ShakilJamil/Computer_graphics_OpenGl" target="_blank" rel="noopener noreferrer">GitHub</a>) &bull; 
-      Commercial Market Management ERP C# (<a href="https://github.com/ShakilJamil/marketmngt" target="_blank" rel="noopener noreferrer">GitHub</a>)
+      1971 Liberation War OpenGL C++ (<a href="https://shakiljamil.github.io/graphics/" target="_blank" rel="noopener noreferrer">Live Site</a> | <a href="https://github.com/ShakilJamil/Computer_graphics_OpenGl" target="_blank" rel="noopener noreferrer">GitHub</a>) &bull; 
+      Commercial Market Management ERP C# (<a href="https://shakiljamil.github.io/market/" target="_blank" rel="noopener noreferrer">Live Site</a> | <a href="https://github.com/ShakilJamil/marketmngt" target="_blank" rel="noopener noreferrer">GitHub</a>)
     </div>
 
     <!-- EXPERIENCE -->
